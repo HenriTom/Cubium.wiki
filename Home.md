@@ -26,13 +26,5 @@ If you want to use Quilt, you'll need to use the [Quilted Fabric API](https://mo
 5. To reset your search engine (if you want to change it), use the command:  
     **/cubium reset_default_se**
 
-## 🖼️ Preview  
-
-**Search Engine Selection (Order randomized):**
-![Search Engine Selection](https://cdn.modrinth.com/data/cached_images/4cd9a42537876d71eee7ac51810c5b5c996e94e1_0.webp)
-
-**Browser Example (On the [Wikipedia Main Page](https://en.wikipedia.org/wiki/Main_Page)):**
-![Browser Example](https://cdn.modrinth.com/data/cached_images/9558e526815294cee5975ea01c7ab99eaad2b5f8.png)
-
 ## 👏 Credits
 - Logo: with the help of [DALL·E 3](https://openai.com/index/dall-e-3/)
