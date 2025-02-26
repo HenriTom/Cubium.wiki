@@ -28,3 +28,7 @@ If you want to use Quilt, you'll need to use the [Quilted Fabric API](https://mo
 
 ## 👏 Credits
 - Logo: with the help of [DALL·E 3](https://openai.com/index/dall-e-3/)
+
+---
+
+**Current Wiki Version:** Cubium v1.0.0
