@@ -31,4 +31,4 @@ If you want to use Quilt, you'll need to use the [Quilted Fabric API](https://mo
 
 ---
 
-**Current Wiki Version:** Cubium v1.0.2
+**Current Wiki Version:** Cubium v1.1.0
