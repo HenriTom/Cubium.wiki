@@ -14,6 +14,9 @@ If you want to use Quilt, you'll need to use the [Quilted Fabric API](https://mo
 
 - **Fully Integrated Browser:** Surf the web while staying in Minecraft.  
 - **Customizable Search Engines:** Choose your preferred search engine for a optimized browsing experience.  
+- **Picture-in-Picture Mode:** Use a floating, movable window to browse while playing.
+- **Minimizable Window:** Minimize the browser while keeping audio and processes active.
+- **File Downloads:** Download files directly through the browser without leaving Minecraft.
 - **Client-Side Only:** No server-side dependencies; works in any singleplayer or multiplayer environment.  
 - **User-Friendly Interface:** Designed for ease of use, just like a regular browser.  
 
@@ -25,6 +28,9 @@ If you want to use Quilt, you'll need to use the [Quilted Fabric API](https://mo
 4. If you haven't closed Minecraft, Cubium will remember your **last visited page** instead.  
 5. To reset your search engine (if you want to change it), use the command:  
     **/cubium reset_default_se**
+
+## 🧩 Works Great with TMYK
+Cubium works seamlessly with the [TMYK](https://modrinth.com/plugin/tmyk) mod by fingerguns83. TMYK allows you to easily access wiki links by typing **/wiki [search term]**, or simply **/wiki** to look up information about blocks, entities, or fluids you're currently looking at.
 
 ## 👏 Credits
 - Logo: with the help of [DALL·E 3](https://openai.com/index/dall-e-3/)
