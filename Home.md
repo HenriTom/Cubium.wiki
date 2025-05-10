@@ -37,4 +37,4 @@ Cubium works seamlessly with the [TMYK](https://modrinth.com/plugin/tmyk) mod by
 
 ---
 
-**Current Wiki Version:** Cubium v1.1.2
+**Current Wiki Version:** Cubium v1.1.3
